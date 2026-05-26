@@ -1,0 +1,25 @@
+# Node
+vtool-app/node_modules/
+vtool-app/dist/
+
+# Rust / Tauri
+src-tauri/target/
+
+# Python
+sidecar/__pycache__/
+sidecar/*.spec
+sidecar/build/
+sidecar/dist/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# 字幕缓存
+**/*.vtool.json
+
+# 系统文件
+.DS_Store
+*.swp
+
+# 开发日志
+/tmp/vtool-*.log

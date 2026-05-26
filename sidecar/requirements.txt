@@ -1,0 +1,16 @@
+# vTool Python Sidecar 依赖
+
+# 音视频处理
+ffmpeg-python>=0.2.0
+
+# ASR（P2 阶段安装，需要 GPU 或 CPU 运行）
+# 安装命令: pip install whisperx
+# 注意: whisperx 需要 pytorch，建议参考 https://github.com/m-bain/whisperX
+
+# 翻译
+deepl>=1.18.0
+
+# HTTP（Ollama 使用标准库 urllib，无需额外依赖）
+
+# 打包（P3 阶段）
+# pyinstaller>=6.0
